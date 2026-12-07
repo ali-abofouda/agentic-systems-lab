@@ -1,0 +1,39 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing & logs
+.pytest_cache/
+.coverage
+logs/
+*.log
+
+# Local vector stores / temp DBs
+*.sqlite
+*.sqlite3
+*.db
+chroma_db/
+faiss_index/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Independent side-project repositories (each has its own .git)
+projects/*/
