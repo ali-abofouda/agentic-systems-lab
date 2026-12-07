@@ -16,7 +16,7 @@ For each transcript provided by the user:
    - Production trade-offs and how it maps directly to `SofraAI` (`M4` constrained FSM / guardrails) and interview questions.
 2. **Document in `docs/<section-folder>/`** in clean Arabic markdown (with Mermaid diagrams where helpful, BiDi-safe backticks, and **zero emojis**).
 3. **Implement clean runnable examples in `notebooks/<section-folder>/`** (clean Python / `.ipynb`, type hints, zero emojis, no hardcoded API keys; default to `ChatGroq` / `ChatGoogleGenerativeAI` with `.env` loading).
-4. **Sync important new terms or interview Q&A** to `D:\Code\ai-ml\interview-prep` when relevant, and keep `README.md`, `D:\Code\ai-ml\SYNC.md`, and `D:\Code\ai-ml\45_DAY_MASTER_PLAN.md` updated.
+4. **Sync important new terms or interview Q&A** to `D:\Code\ai-ml\interview-prep` when relevant, and keep `README.md` and `D:\Code\ai-ml\SYNC.md` updated.
 
 ## 3. Code & Formatting Standards
 - **Zero Emojis** across all files, notebooks, comments, and markdown docs.
