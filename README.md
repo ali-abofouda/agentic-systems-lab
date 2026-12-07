@@ -3,7 +3,6 @@
 معمل عملي وهندسي مستقل لدراسة وتطبيق معماريات الوكلاء الذكيين (`AI Agents`) وأنماط الـ `Agentic RAG` المتقدمة (`LangGraph`, `Multi-Agent`, `CRAG`, `Adaptive RAG`, `Persistent Memory`, `MCP`) تمهيداً لبناء المشروع الإنتاجي الثالث (`WhatsApp Restaurant Agentic RAG`).
 
 * لوحة المزامنة المركزية: [SYNC.md](file:///D:/Code/ai-ml/SYNC.md)
-* لوحة المعالم المرنة: [45_DAY_MASTER_PLAN.md](file:///D:/Code/ai-ml/45_DAY_MASTER_PLAN.md)
 * دليل تشغيل الوكيل: [AGENTS.md](./AGENTS.md)
 
 ---
