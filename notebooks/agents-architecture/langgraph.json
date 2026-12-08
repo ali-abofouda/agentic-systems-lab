@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "studio_tool_agent": "./studio_agent.py:agent"
+  },
+  "env": "../../.env"
+}

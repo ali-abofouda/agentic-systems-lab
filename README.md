@@ -27,7 +27,7 @@ agentic-systems-lab/
 
 | الموضوع | التوثيق (`docs/`) | التطبيق (`notebooks/`) | الحالة |
 | :--- | :--- | :--- | :--- |
-| **Agents Architecture** | [agents-architecture](./docs/agents-architecture/README.md) | `notebooks/agents-architecture/` | قيد التنفيذ |
+| **Agents Architecture** | [agents-architecture](./docs/agents-architecture/README.md) | `notebooks/agents-architecture/` | مكتمل (`6/6`) |
 | **Agentic RAG** | قادم | قادم | قيد الانتظار |
 | **Autonomous RAG** | قادم | قادم | قيد الانتظار |
 | **Multi-Agent RAG** | قادم | قادم | قيد الانتظار |

@@ -9,6 +9,6 @@
 | `Agents And ReAct Agent Architecture` | [react-agent-architecture.md](./react-agent-architecture.md) | — | مكتمل |
 | `ReAct Agent Architecture Implementation` | [react-agent-implementation.md](./react-agent-implementation.md) | [react_agent_implementation.ipynb](../../notebooks/agents-architecture/react_agent_implementation.ipynb) | مكتمل |
 | `Agent With Memory Implementation` | [agent-with-memory.md](./agent-with-memory.md) | [agent_with_memory.ipynb](../../notebooks/agents-architecture/agent_with_memory.ipynb) | مكتمل |
-| `Different Streaming Techniques` | قادم | قادم | قيد الانتظار |
-| `Streaming Using Astream And Stream Events` | قادم | قادم | قيد الانتظار |
-| `Debugging With LangGraph Studio And LangSmith` | قادم | قادم | قيد الانتظار |
+| `Different Streaming Techniques` | [streaming-techniques.md](./streaming-techniques.md) | [streaming_techniques.ipynb](../../notebooks/agents-architecture/streaming_techniques.ipynb) | مكتمل |
+| `Streaming Using Astream And Stream Events` | [astream-and-stream-events.md](./astream-and-stream-events.md) | [astream_and_stream_events.ipynb](../../notebooks/agents-architecture/astream_and_stream_events.ipynb) | مكتمل |
+| `Debugging With LangGraph Studio And LangSmith` | [debugging-langgraph-studio.md](./debugging-langgraph-studio.md) | [studio_agent.py](../../notebooks/agents-architecture/studio_agent.py) + [langgraph.json](../../notebooks/agents-architecture/langgraph.json) | مكتمل |
