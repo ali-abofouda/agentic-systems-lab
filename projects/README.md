@@ -11,4 +11,4 @@
 | المشروع | الوصف | المعمارية | مستودع `GitHub` | الحالة |
 | :--- | :--- | :--- | :--- | :--- |
 | [sql-data-explorer-agent](./sql-data-explorer-agent/README.md) | محلل قواعد بيانات `SQLite` ذاتي التصحيح ومقيّد للقراءة فقط | `LangGraph ReAct` + `Read-Only SQL Guard` + `Pydantic` | [sql-data-explorer-agent](https://github.com/ali-abofouda/sql-data-explorer-agent) | مكتمل (`14/14` اختبارات) |
-| [task-notes-agent](./task-notes-agent/README.md) | مساعد مهام وملاحظات بذاكرة دائمة وبث حي للتوكنز | `LangGraph ReAct` + `SqliteSaver` + `astream_events` | جاهز للرفع (`local`) | مكتمل (`5/5` اختبارات) |
+| [task-notes-agent](./task-notes-agent/README.md) | مساعد مهام وملاحظات بذاكرة دائمة وبث حي للتوكنز | `LangGraph ReAct` + `SqliteSaver` + `astream_events` | [task-notes-agent](https://github.com/ali-abofouda/task-notes-agent) | مكتمل (`5/5` اختبارات) |
