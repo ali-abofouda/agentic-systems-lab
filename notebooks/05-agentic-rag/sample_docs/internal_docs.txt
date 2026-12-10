@@ -1,0 +1,4 @@
+Internal Engineering Architecture Spec:
+- Production services run on FastAPI behind an async gateway with Redis rate limiting.
+- All retrieval pipelines enforce tenant_id metadata filtering and a 50ms semantic cache.
+- Production transformer deployment uses vLLM with FP8 KV-cache quantization for low p95 latency.

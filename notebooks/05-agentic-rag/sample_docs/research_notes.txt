@@ -1,0 +1,3 @@
+Internal AI Research Notes:
+- Transformer Variant Benchmark: Grouped-Query Attention (GQA) reduced KV-cache memory by 4x with <0.5% accuracy drop on internal retrieval tasks.
+- Agent Design Finding: Bounding ReAct loops with Pydantic state schemas cut invalid tool calls by 62%.
