@@ -31,8 +31,8 @@ agentic-systems-lab/
 | **02** | **LangChain Modern Updates** (`v1+`, `create_agent`, `Structured Output`) | [02-langchain-modern-updates](./docs/02-langchain-modern-updates/README.md) | `notebooks/02-langchain-modern-updates/` (`stages` + `playground`) | مكتمل |
 | **03** | **LangGraph Fundamentals** (`Pregel`, `StateGraph`, `Reducers`, `Checkpointing`) | [03-langgraph-fundamentals](./docs/03-langgraph-fundamentals/README.md) | `notebooks/03-langgraph-fundamentals/` (`stages` + `playground`) | مكتمل |
 | **04** | **Agents Architecture** (`ReAct`, `Memory`, `Streaming`, `Studio`) | [04-agents-architecture](./docs/04-agents-architecture/README.md) | `notebooks/04-agents-architecture/` | مكتمل (`6/6`) |
-| **05** | **Agentic RAG** (`Basic`, `ReAct RAG`, `Multi-Tool`, `Dual-Index`) | [05-agentic-rag](./docs/05-agentic-rag/README.md) | `notebooks/05-agentic-rag/` | قيد التنفيذ |
-| **06** | **Autonomous RAG** | قادم | قادم | قيد الانتظار |
+| **05** | **Agentic RAG** (`Basic`, `ReAct RAG`, `Multi-Tool`, `Dual-Index`) | [05-agentic-rag](./docs/05-agentic-rag/README.md) | `notebooks/05-agentic-rag/` | مكتمل |
+| **06** | **Autonomous RAG** (`CoT`, `Self-Reflection`, `Query Planning`, `Synthesis`) | [06-autonomous-rag](./docs/06-autonomous-rag/README.md) | `notebooks/06-autonomous-rag/` | مكتمل (`6/6`) |
 | **07** | **Multi-Agent RAG** | قادم | قادم | قيد الانتظار |
 | **08** | **Corrective RAG (CRAG)** | قادم | قادم | قيد الانتظار |
 | **09** | **Adaptive RAG** | قادم | قادم | قيد الانتظار |

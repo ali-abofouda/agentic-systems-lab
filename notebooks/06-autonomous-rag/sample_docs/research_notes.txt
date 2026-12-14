@@ -1,0 +1,5 @@
+Transformer Evaluation Notes:
+1. Accuracy & Reasoning Benchmarks: Evaluated models using Chain-of-Thought prompting on multi-step math and QA tasks.
+2. Efficiency Experiments: Measured TTFT, p95 latency, and KV-cache memory across GQA and MHA variants.
+3. Human Evaluation: Conducted blind pairwise preference reviews focusing on faithfulness, clarity, and hallucination rate.
+4. Long-Context Stress Tests: Tested Needle-in-a-Haystack retrieval recall at 32K and 128K context windows.

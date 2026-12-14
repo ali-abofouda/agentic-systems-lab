@@ -1,0 +1,4 @@
+Autonomous Agent & Transformer Architecture Notes:
+- Agent loops in transformer-based systems cycle through Thought, Action, Observation, and Reflection.
+- Feedback mechanisms allow agents to inspect tool errors or incomplete answers and refine queries.
+- Production transformer serving relies on Grouped-Query Attention (GQA) and FP8 KV-cache on vLLM.
