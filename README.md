@@ -33,7 +33,7 @@ agentic-systems-lab/
 | **04** | **Agents Architecture** (`ReAct`, `Memory`, `Streaming`, `Studio`) | [04-agents-architecture](./docs/04-agents-architecture/README.md) | `notebooks/04-agents-architecture/` | مكتمل (`6/6`) |
 | **05** | **Agentic RAG** (`Basic`, `ReAct RAG`, `Multi-Tool`, `Dual-Index`) | [05-agentic-rag](./docs/05-agentic-rag/README.md) | `notebooks/05-agentic-rag/` | مكتمل |
 | **06** | **Autonomous RAG** (`CoT`, `Self-Reflection`, `Query Planning`, `Synthesis`) | [06-autonomous-rag](./docs/06-autonomous-rag/README.md) | `notebooks/06-autonomous-rag/` | مكتمل (`6/6`) |
-| **07** | **Multi-Agent RAG** | قادم | قادم | قيد الانتظار |
+| **07** | **Multi-Agent RAG** (`Network`, `Supervisor`, `Hierarchical`) | [07-multi-agent-rag](./docs/07-multi-agent-rag/README.md) | `notebooks/07-multi-agent-rag/` | مكتمل (`4/4`) |
 | **08** | **Corrective RAG (CRAG)** | قادم | قادم | قيد الانتظار |
 | **09** | **Adaptive RAG** | قادم | قادم | قيد الانتظار |
 | **10** | **Persistent Memory** | قادم | قادم | قيد الانتظار |

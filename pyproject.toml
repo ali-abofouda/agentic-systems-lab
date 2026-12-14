@@ -7,7 +7,9 @@ authors = [
     { name = "Ali Ashraf", email = "ali.ashraf.abofouda@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain-tavily>=0.2.18",
+]
 
 [project.scripts]
 agentic-systems-lab = "agentic_systems_lab:main"

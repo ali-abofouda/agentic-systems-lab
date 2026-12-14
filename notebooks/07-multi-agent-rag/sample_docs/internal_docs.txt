@@ -1,0 +1,5 @@
+Internal Engineering Notes on Transformer Variants in Production Deployment:
+- Multi-Head Attention (MHA) offers strong representational quality but incurs linear KV-cache growth per head.
+- Grouped-Query Attention (GQA) reduces KV-cache memory by 4x-8x with <0.5% accuracy drop on serving benchmarks.
+- Multi-Query Attention (MQA) maximizes decoding throughput by sharing a single K/V head across all query heads.
+- Production serving stacks pair GQA with vLLM PagedAttention and FP8 KV-cache quantization to cut p95 latency.
